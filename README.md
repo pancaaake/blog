@@ -171,4 +171,4 @@ npm run build      # dist/ に公開用のファイルを出力
 - 出力は静的な HTML のみで、サーバー側のプログラムやデータベースはありません。
 - `.npmrc` で依存パッケージのバージョンを固定し、インストール時のスクリプト実行を禁止しています。
 - GitHub Actions は公式のものだけを、コミットの SHA で固定して使っています。
-- Dependabot が依存パッケージと Actions の更新を週1回知らせます。
+- 依存パッケージと Actions の更新・脆弱性は `npm run check-updates` で確認します（Dependabot は使っていません）。ファイルは変更せず、調べて表示するだけです。前回から7日以内なら省略するには `npm run check-updates -- --if-stale 7`。
